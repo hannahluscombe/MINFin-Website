@@ -9,7 +9,7 @@
 title: MINFin
 logo: "/assets/img/logos/minfin.svg"
 description: "GitHub helps government build software better, together"
-baseurl: "/minfin"
+baseurl: "/MINFin-Website"
 permalink: "/stories/:title"
 relative_permalinks: false
 forum_slug: "minfin"
